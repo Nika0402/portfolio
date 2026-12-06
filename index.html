@@ -4,17 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Véronique Yessougnon HOUNKPEVI — Portfolio</title>
+<meta name="description" content="Portfolio de Véronique Yessougnon HOUNKPEVI, étudiante en Licence 3 Informatique à ESGIS Bénin.">
+<meta name="theme-color" content="#071426">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
 <link rel="stylesheet" href="style.css">
-
 </head>
 <body>
 
-<nav>
+<nav class="nav" id="nav">
   <div class="nav-inner">
-    <div class="nav-logo">VH<span>.</span></div>
-    <ul class="nav-links">
+    <a class="logo" href="#top" aria-label="Accueil">VH<i>.</i></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <ul class="menu" id="menu">
       <li><a href="#about">Profil</a></li>
       <li><a href="#formation">Formation</a></li>
       <li><a href="#skills">Compétences</a></li>
@@ -24,179 +28,192 @@
   </div>
 </nav>
 
-<header class="hero wrap">
-  <div class="hero-inner">
-    <div>
-      <div class="hero-index">Portfolio <span>—</span> Développement informatique</div>
-      <h1 class="name">Véronique Yessougnon<br><span class="accent">HOUNKPEVI</span></h1>
-      <p class="role">Étudiante en Licence 2 Informatique à ESGIS Bénin. Je construis des applications web avec Laravel, React et PHP, avec pour cap le <strong>développement sécurisé (DevSecOps)</strong>.</p>
-      <div class="hero-links">
-        <a class="btn primary" href="mon_cv.pdf" target="_blank" rel="noopener">Voir mon CV</a>
-        <a class="btn" href="#projects">Voir les projets</a>
-        <a class="btn" href="https://github.com/Nika0402" target="_blank" rel="noopener">GitHub</a>
+<header class="hero dark" id="top">
+  <svg class="circuit" viewBox="0 0 600 700" aria-hidden="true" preserveAspectRatio="xMaxYMid slice">
+    <g fill="none" stroke="currentColor" stroke-width="1">
+      <path d="M0 120H180L220 160H420L460 120H600"/>
+      <path d="M0 300H90L130 340H330L370 300H600"/>
+      <path d="M0 520H240L280 480H600"/>
+      <path d="M300 0V90L340 130V330"/>
+      <path d="M480 700V560L440 520V420"/>
+    </g>
+    <g fill="currentColor">
+      <circle cx="180" cy="120" r="3"/><circle cx="420" cy="160" r="3"/><circle cx="330" cy="340" r="3"/>
+      <circle cx="240" cy="520" r="3"/><circle cx="340" cy="130" r="3"/><circle cx="440" cy="420" r="3"/>
+    </g>
+  </svg>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="mono tag">Portfolio · Développement informatique</p>
+      <h1>Véronique Yessougnon <span>HOUNKPEVI</span></h1>
+      <p class="lead">Étudiante en Licence 3 Informatique à ESGIS Bénin. Je construis des applications web avec <strong>Laravel, React et PHP</strong>.</p>
+      <div class="actions">
+        <a class="btn solid" href="mon_cv.pdf" target="_blank" rel="noopener">Voir mon CV</a>
+        <a class="btn line" href="#projects">Voir les projets</a>
+        <a class="btn line" href="https://github.com/Nika0402" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
-    <div class="hero-photo-frame">
-      <img src="photo.jpg" alt="Véronique Yessougnon HOUNKPEVI" onerror="this.style.display='none'; document.getElementById('photo-placeholder').style.display='flex';">
-      <div class="hero-photo-placeholder" id="photo-placeholder" style="display:none;">
-        <span class="initials">VH</span>
-        <span class="hint">Ajoute "photo.jpg" à côté de index.html</span>
-      </div>
-    </div>
+    <figure class="portrait">
+      <img src="photo.jpg" width="864" height="1080" alt="Véronique Yessougnon HOUNKPEVI" fetchpriority="high">
+    </figure>
   </div>
 </header>
 
-<main class="wrap">
+<main>
 
-  <section id="about">
-    <div class="sec-head">
-      <div><div class="eyebrow">01 — Profil</div><h2>Profil personnel</h2></div>
-    </div>
-    <div class="about-grid">
+<section id="about" class="light">
+  <div class="wrap split">
+    <div class="head"><h2>Profil personnel</h2></div>
+    <div class="about-body">
       <div class="about-text reveal">
-        <p>Étudiante en 2ᵉ année de Licence en Informatique à <strong>ESGIS Bénin</strong>, passionnée par le développement logiciel et les nouvelles technologies.</p>
+        <p>Étudiante en 3ᵉ année de Licence en Informatique à <strong>ESGIS Bénin</strong>, passionnée par le développement logiciel et les nouvelles technologies.</p>
         <p>Compétences en développement web, programmation et gestion de bases de données avec <strong>PHP, JavaScript, Python, Laravel, React et MySQL</strong>.</p>
-        <p>Curieuse, rigoureuse et impliquée, je souhaite mettre mes connaissances en pratique dans un environnement professionnel tout en continuant à développer mes compétences, avec pour objectif de m'orienter vers le développement sécurisé (<strong>DevSecOps</strong>).</p>
+        <p>Curieuse, rigoureuse et impliquée, je souhaite mettre mes connaissances en pratique dans un environnement professionnel tout en continuant à développer mes compétences.</p>
       </div>
-      <div class="info-list reveal">
-        <div class="info-row"><span>Établissement</span><span>ESGIS Bénin</span></div>
-        <div class="info-row"><span>Niveau</span><span>Licence 2</span></div>
-        <div class="info-row"><span>Lieu</span><span>Abomey-Calavi</span></div>
-        <div class="info-row"><span>Objectif</span><span>DevSecOps</span></div>
-        <div class="info-row"><span>GitHub</span><span>Nika0402</span></div>
-      </div>
+      <dl class="facts reveal">
+        <div><dt>Établissement</dt><dd>ESGIS Bénin</dd></div>
+        <div><dt>Niveau</dt><dd>Licence 3</dd></div>
+        <div><dt>Lieu</dt><dd>Abomey-Calavi</dd></div>
+        <div><dt>Objectif</dt><dd>Développement web</dd></div>
+        <div><dt>GitHub</dt><dd>Nika0402</dd></div>
+      </dl>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="formation">
-    <div class="sec-head"><div><div class="eyebrow">02 — Parcours</div><h2>Formation &amp; diplômes</h2></div></div>
-    <div class="timeline">
-      <div class="t-item reveal">
-        <div class="t-year">2025—2026</div>
-        <div><div class="t-title">Licence 2 en Informatique</div><div class="t-sub">ESGIS Bénin — en cours</div></div>
-      </div>
-      <div class="t-item reveal">
-        <div class="t-year">2024—2025</div>
-        <div><div class="t-title">Licence 1 en Informatique</div><div class="t-sub">ESGIS Bénin</div></div>
-      </div>
-      <div class="t-item reveal">
-        <div class="t-year">2021—2024</div>
-        <div><div class="t-title">Baccalauréat</div><div class="t-sub">Collège Catholique Don Zéfirino Agostini — obtenu en 2024</div></div>
-      </div>
-      <div class="t-item reveal">
-        <div class="t-year">2017—2021</div>
-        <div><div class="t-title">BEPC</div><div class="t-sub">Collège d'Enseignement Général Cocotomey — obtenu en 2021</div></div>
-      </div>
-      <div class="t-item reveal">
-        <div class="t-year">2011—2017</div>
-        <div><div class="t-title">CEP</div><div class="t-sub">Complexe Scolaire "La Miséricorde" — obtenu en 2017</div></div>
-      </div>
+<section id="formation" class="dark">
+  <div class="wrap split">
+    <div class="head"><h2>Formation &amp; diplômes</h2></div>
+    <ol class="timeline">
+      <li class="reveal"><span class="mono yr">2026—2027</span><h3>Licence 3 en Informatique</h3><p>ESGIS Bénin — en cours</p></li>
+      <li class="reveal"><span class="mono yr">2025—2026</span><h3>Licence 2 en Informatique</h3><p>ESGIS Bénin</p></li>
+      <li class="reveal"><span class="mono yr">2024—2025</span><h3>Licence 1 en Informatique</h3><p>ESGIS Bénin</p></li>
+      <li class="reveal"><span class="mono yr">2021—2024</span><h3>Baccalauréat</h3><p>Collège Catholique Don Zéfirino Agostini — obtenu en 2024</p></li>
+      <li class="reveal"><span class="mono yr">2017—2021</span><h3>BEPC</h3><p>Collège d'Enseignement Général Cocotomey — obtenu en 2021</p></li>
+      <li class="reveal"><span class="mono yr">2011—2017</span><h3>CEP</h3><p>Complexe Scolaire "La Miséricorde" — obtenu en 2017</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="skills" class="light">
+  <div class="wrap">
+    <div class="head"><h2>Compétences</h2></div>
+    <div class="skills">
+      <div class="cat reveal"><h3 class="mono">Langages</h3><ul>
+        <li><i class="devicon-php-plain"></i>PHP</li><li><i class="devicon-javascript-plain"></i>JavaScript</li><li><i class="devicon-python-plain"></i>Python</li><li><i class="devicon-html5-plain"></i>HTML</li><li><i class="devicon-css3-plain"></i>CSS</li></ul></div>
+      <div class="cat reveal"><h3 class="mono">Frameworks</h3><ul>
+        <li><i class="devicon-laravel-plain"></i>Laravel</li><li><i class="devicon-react-original"></i>React</li></ul></div>
+      <div class="cat reveal"><h3 class="mono">Bases de données</h3><ul>
+        <li><i class="devicon-mysql-plain"></i>MySQL</li><li><i class="devicon-sqlite-plain"></i>SQLite</li></ul></div>
+      <div class="cat reveal"><h3 class="mono">Outils</h3><ul>
+        <li><i class="devicon-git-plain"></i>Git / GitHub</li><li><i class="devicon-docker-plain"></i>Docker</li><li><i class="devicon-linux-plain"></i>Linux</li><li><i class="devicon-vscode-plain"></i>VS Code</li></ul></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="skills">
-    <div class="sec-head"><div><div class="eyebrow">03 — Stack</div><h2>Compétences</h2></div></div>
-    <div class="skills-list">
-      <div class="skill-row reveal"><h3>Langages</h3><div class="tags"><span>PHP</span><span>JavaScript</span><span>Python</span><span>HTML / CSS</span></div></div>
-      <div class="skill-row reveal"><h3>Frameworks</h3><div class="tags"><span>Laravel</span><span>React</span></div></div>
-      <div class="skill-row reveal"><h3>Bases de données</h3><div class="tags"><span>MySQL</span><span>SQLite</span></div></div>
-      <div class="skill-row reveal"><h3>Outils</h3><div class="tags"><span>Git / GitHub</span><span>Docker</span><span>Linux</span><span>VS Code</span></div></div>
+<section id="projects" class="deep">
+  <div class="wrap">
+    <div class="head row"><h2>Projets récents</h2><span class="mono count">6 projets</span></div>
+    <div class="projects">
+
+      <article class="proj big reveal">
+        <div class="vis" aria-hidden="true"><span class="mono">Laravel</span><b>mon_entreprise</b></div>
+        <div class="info">
+          <h3>mon_entreprise</h3>
+          <p class="mono meta">Blog d'entreprise · Solo · Académique</p>
+          <p>Contrôleur avec plusieurs routes, vues Blade et mise en forme CSS. Préparé et présenté en soutenance orale.</p>
+          <ul class="stack"><li>Laravel</li><li>Blade</li><li>CSS</li></ul>
+          <a class="more" href="https://github.com/Nika0402/mon_entreprise" target="_blank" rel="noopener">Voir le projet</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="vis" aria-hidden="true"><span class="mono">PHP</span><b>Agora</b></div>
+        <div class="info">
+          <h3>Agora</h3>
+          <p class="mono meta">Réseau social · Groupe · Académique</p>
+          <p>Interface utilisateur responsive avec backend PHP et base de données MySQL.</p>
+          <ul class="stack"><li>PHP</li><li>MySQL</li><li>JS</li></ul>
+          <a class="more" href="https://github.com/Nika0402/mon_reseau_social" target="_blank" rel="noopener">Voir le projet</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="vis" aria-hidden="true"><span class="mono">HTML · CSS · JS</span><b>Restaurant</b></div>
+        <div class="info">
+          <h3>Restaurant</h3>
+          <p class="mono meta">Site vitrine · Solo · Personnel</p>
+          <p>Pages accueil, menu, commande, réservation et contact. Interface responsive.</p>
+          <ul class="stack"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+          <a class="more" href="https://github.com/Nika0402/restaurant" target="_blank" rel="noopener">Voir le projet</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="vis" aria-hidden="true"><span class="mono">Python</span><b>Music_Label</b></div>
+        <div class="info">
+          <h3>Music_Label</h3>
+          <p class="mono meta">Application console · Groupe · Académique</p>
+          <p>Scripts de gestion et traitement de données avec environnements virtuels et modules structurés.</p>
+          <ul class="stack"><li>Python</li></ul>
+          <a class="more" href="https://github.com/Nika0402/Music_Label" target="_blank" rel="noopener">Voir le projet</a>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="vis" aria-hidden="true"><span class="mono">Laravel · Eloquent</span><b>techStock</b></div>
+        <div class="info">
+          <h3>techStock</h3>
+          <p class="mono meta">Gestion de parc informatique · Solo · Académique</p>
+          <p>Application de gestion d'équipements, de salles et d'interventions de maintenance, avec backend PHP et ORM Eloquent.</p>
+          <ul class="stack"><li>Laravel</li><li>PHP</li><li>MySQL</li><li>Eloquent</li></ul>
+          <a class="more" href="https://github.com/Nika0402/techStock" target="_blank" rel="noopener">Voir le projet</a>
+        </div>
+      </article>
+
+      <article class="proj big reveal">
+        <div class="vis" aria-hidden="true"><span class="mono">Laravel · React</span><b>GDEc</b></div>
+        <div class="info">
+          <h3>GDEc</h3>
+          <p class="mono meta">Gestion de demandes de location et décoration évènementielle · Équipe · Professionnel</p>
+          <p>Application de demandes de location et décoration évènementielle, avec backend Laravel, MySQL et Frontend React.</p>
+          <ul class="stack"><li>Laravel</li><li>MySQL</li><li>React</li></ul>
+          <a class="more" href="https://github.com/Nika0402/GDec" target="_blank" rel="noopener">Voir le projet</a>
+        </div>
+      </article>
+
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="projects">
-    <div class="sec-head"><div><div class="eyebrow">04 — Réalisations</div><h2>Projets récents</h2></div><span class="sec-count">5 projets</span></div>
-    <div class="proj-list">
-
-      <div class="proj-row reveal">
-        <div class="proj-idx">01</div>
-        <div class="proj-body">
-          <div class="proj-title">mon_entreprise</div>
-          <span class="proj-type">Blog d'entreprise · Solo · Académique</span>
-          <p class="proj-desc">Contrôleur avec plusieurs routes, vues Blade et mise en forme CSS. Préparé et présenté en soutenance orale.</p>
-          <div class="proj-stack"><span>Laravel</span><span>Blade</span><span>CSS</span></div>
-        </div>
-        <a class="proj-link" href="https://github.com/Nika0402/mon_entreprise" target="_blank" rel="noopener">Voir le projet ↗</a>
-      </div>
-
-      <div class="proj-row reveal">
-        <div class="proj-idx">02</div>
-        <div class="proj-body">
-          <div class="proj-title">Agora</div>
-          <span class="proj-type">Réseau social · Groupe · Académique</span>
-          <p class="proj-desc">Interface utilisateur responsive avec backend PHP et base de données MySQL.</p>
-          <div class="proj-stack"><span>PHP</span><span>MySQL</span><span>JS</span></div>
-        </div>
-        <a class="proj-link" href="https://github.com/Nika0402/mon_reseau_social" target="_blank" rel="noopener">Voir le projet ↗</a>
-      </div>
-
-      <div class="proj-row reveal">
-        <div class="proj-idx">03</div>
-        <div class="proj-body">
-          <div class="proj-title">Restaurant</div>
-          <span class="proj-type">Site vitrine · Solo · Personnel</span>
-          <p class="proj-desc">Pages accueil, menu, commande, réservation et contact. Interface responsive.</p>
-          <div class="proj-stack"><span>HTML</span><span>CSS</span><span>JS</span></div>
-        </div>
-        <a class="proj-link" href="https://github.com/Nika0402/restaurant" target="_blank" rel="noopener">Voir le projet ↗</a>
-      </div>
-
-      <div class="proj-row reveal">
-        <div class="proj-idx">04</div>
-        <div class="proj-body">
-          <div class="proj-title">Music_Label</div>
-          <span class="proj-type">Application console · Groupe · Académique</span>
-          <p class="proj-desc">Scripts de gestion et traitement de données avec environnements virtuels et modules structurés.</p>
-          <div class="proj-stack"><span>Python</span></div>
-        </div>
-        <a class="proj-link" href="https://github.com/Nika0402/Music_Label" target="_blank" rel="noopener">Voir le projet ↗</a>
-      </div>
-
-      <div class="proj-row reveal">
-        <div class="proj-idx">05</div>
-        <div class="proj-body">
-          <div class="proj-title">techStock</div>
-          <span class="proj-type">Gestion de parc informatique · Solo · Académique</span>
-          <p class="proj-desc">Application de gestion d'équipements, de salles et d'interventions de maintenance, avec backend PHP et ORM Eloquent.</p>
-          <div class="proj-stack"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>Eloquent</span></div>
-        </div>
-        <a class="proj-link" href="https://github.com/Nika0402/techStock" target="_blank" rel="noopener">Voir le projet ↗</a>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="interests">
-    <div class="sec-head"><div><div class="eyebrow">05 — Ailleurs</div><h2>Centres d'intérêt</h2></div></div>
-    <div class="interest-row">
-      <span class="interest-chip reveal">Lecture</span>
-      <span class="interest-chip reveal">Séries</span>
-      <span class="interest-chip reveal">Couture</span>
-      <span class="interest-chip reveal">Graphisme</span>
-      <span class="interest-chip reveal">Voyages</span>
-    </div>
-  </section>
+<section id="interests" class="light">
+  <div class="wrap split">
+    <div class="head"><h2>Centres d'intérêt</h2></div>
+    <ul class="interests reveal">
+      <li>Lecture</li><li>Séries</li><li>Couture</li><li>Graphisme</li><li>Voyages</li>
+    </ul>
+  </div>
+</section>
 
 </main>
 
-<footer id="contact" class="wrap">
-  <div class="contact-block">
+<footer id="contact" class="dark">
+  <div class="wrap contact">
     <div>
-      <div class="eyebrow">06 — Contact</div>
       <h2>Mes coordonnées</h2>
-      <p class="contact-sub">Ouverte aux stages et opportunités en développement web.</p>
+      <p class="lead">Ouverte aux stages et opportunités en développement web.</p>
+      <a class="btn solid" href="mailto:veroniquehounkpevi17@gmail.com">Écrire un e-mail</a>
     </div>
-    <div class="contact-links">
-      <a href="mailto:veroniquehounpkevi@gmail.com">veroniquehounpkevi@gmail.com</a>
-      <a href="https://github.com/Nika0402" target="_blank" rel="noopener">github.com/Nika0402</a>
-      <span style="color:var(--ink-dim)">Abomey-Calavi, Bénin</span>
-    </div>
+    <ul class="links">
+      <li><a href="mailto:veroniquehounkpevi17@gmail.com">veroniquehounkpevi17@gmail.com</a></li>
+      <li><a href="tel:+2290142181989">01 42 18 19 89</a></li>
+      <li><a href="https://github.com/Nika0402" target="_blank" rel="noopener">github.com/Nika0402</a></li>
+      <li><span>Abomey-Calavi, Bénin</span></li>
+    </ul>
   </div>
-  <div class="foot-note">Dernière mise à jour — Juillet 2026</div>
+  <p class="wrap mono foot">Dernière mise à jour — Décembre 2026</p>
 </footer>
 
 <script src="script.js"></script>
-
-
 </body>
 </html>
